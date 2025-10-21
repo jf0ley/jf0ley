@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Hi, I'm James Foley
 
-<!--
-**jf0ley/jf0ley** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final-year BSc student in **Digital Forensics & Cyber Security** at TUD.  
+🔐 Interested in **Network Security, Penetration Testing, and Digital Forensics**.  
+💻 Experienced with **pfSense, nftables, Wireshark, Python, and PHP**.
 
-Here are some ideas to get you started:
+## 🚀 Featured Projects
+- [**DunKeyProject**](https://github.com/jf0ley/DunKeyProject) – Web-based encryption and key handling demo.  
+- [**CryptoHacks**](https://github.com/jf0ley/CryptoHacks) – Python cryptography challenge repository.  
+- [**Level2PHP**](https://github.com/jf0ley/Level2PHP) – PHP web app for dynamic content and secure input.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+Network analytics, honeypots, and Python automation for security analysis.  
+
+## 🌍 Connect
+[LinkedIn](https://linkedin.com/in/james-foley1704) | [Email](mailto:james17foley04@gmail.com)

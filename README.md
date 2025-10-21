@@ -1,6 +1,6 @@
 # 👋 Hi, I'm James Foley
 
-🎓 Final-year BSc student in **Digital Forensics & Cyber Security** at TUD.  
+🎓 Final-year Hons BSc student in **Digital Forensics & Cyber Security** at TUD.  
 🔐 Interested in **Network Security, Penetration Testing, and Digital Forensics**.  
 💻 Experienced with **pfSense, nftables, Wireshark, Python, and PHP**.
 
